@@ -32,8 +32,14 @@ The link points to `/resume.pdf`.
 ## Build
 
 ```bash
-npm run build
-npm start
+From the project root:
+npm install
+npm run dev
+Open http://localhost:3000.
+To also run the chat backend (requires Python 3.12+), in another terminal:
+cd backend
+source .venv/bin/activate
+uvicorn server:app --reload --port 8000
 ```
 
 ## Stack
