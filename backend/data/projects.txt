@@ -1,32 +1,273 @@
-Project: ebzeal.online — AI Digital Portfolio & Virtual Assistant
+SOLA AJAYI   /   INDEPENDENT PROJECT PORTFOLIO
+01
+INDEPENDENT ENGINEERING PORTFOLIO
+Sola Ajayi
+Software Engineering, AI & Cloud / DevOps
+04
+Cloud / DevOps
+02
+Voice automation
+04
+AI & data
+A collection of independent projects spanning cloud infrastructure, deployment automation, agentic
+AI, voice interfaces and data-driven applications.
+AWS Certified Solutions Architect – Associate
+www.ebzeal.online | github.com/ebzeal | LinkedIn
+Scope: personal and independent work only. Diagrams are original simplified illustrations, not application screenshots.
+Unconfirmed implementation details are identified.
 
-Project description:
-An AI-powered digital portfolio and virtual assistant that lets visitors explore my professional experience, technical expertise, projects, and career highlights through a conversational interface. I built the frontend with Next.js, React, TypeScript, and Tailwind CSS, and developed the backend using Python and FastAPI. The assistant integrates with OpenAI's API and maintains conversation context across user sessions. The application is designed for serverless AWS deployment using Lambda, API Gateway, S3, CloudFront, ECR, Docker, and Infrastructure as Code.
 
-Live at: https://www.ebzeal.online/
+SOLA AJAYI   /   INDEPENDENT PROJECT PORTFOLIO
+02
+Project index
+01 / AWS Cloud Migration & Infrastructure Automation
+CLOUD / DEVOPS · Page 3
+02 / AWS Auto Scaling & High Availability
+CLOUD / DEVOPS · Page 4
+03 / CI/CD Automation & Container Deployment
+CLOUD / DEVOPS · Page 5
+04 / Kubernetes & Cloud-Native Infrastructure
+CLOUD / DEVOPS · Page 6
+05 / Voice-Enabled Inventory Management
+AI / AUTOMATION · Page 7
+06 / Telephone Voice Customer Support
+AI / AUTOMATION · Page 8
+07 / AI-Powered Digital Twin
+AI ENGINEERING · Page 9
+08 / Agentic AI Customer Support System
+AI ENGINEERING · Page 10
+09 / MediNotes Pro
+AI ENGINEERING · Page 11
+10 / FIFA World Cup Predictor
+DATA / AI · Page 12
 
-Top 5 skills:
-1. Generative AI
-2. Amazon Web Services (AWS)
-3. Next.js
-4. Python
-5. Infrastructure as Code (IaC)
 
-Other relevant skills: FastAPI, TypeScript, React.js, Docker, REST APIs, OpenAI API, Terraform, Amazon Lambda, Amazon S3.
+SOLA AJAYI   /   INDEPENDENT PROJECT PORTFOLIO
+03
+01 / CLOUD / DEVOPS
+AWS Cloud Migration &
+Infrastructure Automation
+Migrated a WordPress application and its MySQL database to AWS, with repeatable infrastructure
+and server configuration.
+TECHNOLOGY STACK
+AWS EC2 · RDS · S3 · IAM · VPC · Terraform · Ansible · MySQL
+Terraform
+AWS VPC / EC2
+WordPress
+RDS / MySQL
+Logical system view  /  simplified illustration
+Implementation highlights
+• Terraform provisions compute, networking, database, security and monitoring resources.
+• Ansible automates Linux configuration and application deployment.
+• EC2 hosts WordPress, RDS hosts MySQL, and S3 provides object storage.
+System design
+Infrastructure as code separates provisioning from configuration; IAM and VPC provide access and
+network boundaries.
+https://github.com/ebzeal/wordpress-migration-to-aws
 
-============================================================
-Project: MediNotes Pro — AI Consultation Notes Assistant
 
-Project description:
-An AI-powered assistant that turns a doctor's consultation notes into a professional summary, actionable next steps, and a patient-friendly email. I built the frontend with Next.js (Pages Router), React, TypeScript, and Tailwind CSS, and developed the backend using Python and FastAPI with streaming (SSE) responses. The assistant integrates with DeepSeek's LLM through an OpenAI-compatible API, and uses Clerk for authentication and subscription gating. The application is packaged with Docker and prepared for serverless AWS deployment using the Lambda Web Adapter, with the Next.js static export served from the FastAPI container.
+SOLA AJAYI   /   INDEPENDENT PROJECT PORTFOLIO
+04
+02 / CLOUD / DEVOPS
+AWS Auto Scaling & High
+Availability
+Designed an elastic web application infrastructure that adjusts compute capacity according to
+demand.
+TECHNOLOGY STACK
+EC2 · ALB · Auto Scaling Groups · CloudWatch · Terraform
+Web traffic
+Load balancer
+EC2 fleet
+CloudWatch
+Logical system view  /  simplified illustration
+Implementation highlights
+• Provisioned load balancing and EC2 Auto Scaling Groups with Terraform.
+• Configured CPU-based scaling policies.
+• Used CloudWatch metrics to validate scaling behavior and infrastructure performance.
+System design
+The load balancer distributes requests across instances; metrics inform scaling decisions and
+capacity changes.
+https://github.com/ebzeal/AWS-Auto-Scaling-Web-Application
 
-Live at: https://6oic2tbfjxcxw4g7nv4kxg4uba0bumpz.lambda-url.us-east-2.on.aws/
 
-Top 5 skills:
-1. Generative AI
-2. Next.js
-3. Python
-4. FastAPI
-5. Amazon Web Services (AWS)
+SOLA AJAYI   /   INDEPENDENT PROJECT PORTFOLIO
+05
+03 / CLOUD / DEVOPS
+CI/CD Automation & Container
+Deployment
+Automated the path from application source code to containerized AWS deployment.
+TECHNOLOGY STACK
+Jenkins · GitHub Actions · Docker · ECS · ECR · Terraform
+Git repository
+CI pipeline
+Docker / ECR
+Amazon ECS
+Logical system view  /  simplified illustration
+Implementation highlights
+• Built pipelines for container builds, image publishing and application deployment.
+• Published Docker images to Amazon ECR and deployed them to ECS.
+• Used Terraform and Jenkins to automate infrastructure and deployment workflows.
+System design
+Separating build artifacts from deployment enables repeatable releases and versioned container
+images.
+https://github.com/ebzeal/aws-jenkins-deployment
 
-Other relevant skills: TypeScript, React.js, Docker, REST APIs, Tailwind CSS, DeepSeek, OpenAI-compatible API, Clerk, Amazon Lambda, Serverless, SSE/Streaming Responses.
+
+SOLA AJAYI   /   INDEPENDENT PROJECT PORTFOLIO
+06
+04 / CLOUD / DEVOPS
+Kubernetes & Cloud-Native
+Infrastructure
+Deployed and operated containerized workloads on a managed Kubernetes platform.
+TECHNOLOGY STACK
+Amazon EKS · Kubernetes · Helm · Prometheus · Grafana · CloudWatch
+Helm charts
+EKS cluster
+Pods / Services
+Observability
+Logical system view  /  simplified illustration
+Implementation highlights
+• Managed Deployments, Services, ConfigMaps, Secrets and Horizontal Pod Autoscaling.
+• Used Helm for application packaging and deployment.
+• Implemented monitoring and diagnosed image pull, crash, scheduling and probe failures.
+System design
+Kubernetes reconciles desired workload state; monitoring supports troubleshooting and capacity
+decisions.
+https://github.com/ebzeal/cloud-enterprise-capstone
+
+
+SOLA AJAYI   /   INDEPENDENT PROJECT PORTFOLIO
+07
+05 / AI / AUTOMATION
+Voice-Enabled Inventory
+Management
+Built an inventory-management automation with a conversational voice interface.
+TECHNOLOGY STACK
+n8n · Voice agent · Workflow automation
+Voice request
+Voice agent
+n8n workflow
+Inventory system
+Logical system view  /  simplified illustration
+Implementation highlights
+• Designed voice-driven interaction with inventory workflows.
+• Used n8n to orchestrate automation steps and connect the voice interface to business operations.
+• Demonstrated the application through a LinkedIn project post.
+System design
+Illustrative flow: interpret the request, route it to the relevant workflow and return the result. Specific
+integrations are not confirmed.
+https://www.linkedin.com/feed/update/urn:li:activity:7530951913773834241/
+
+
+SOLA AJAYI   /   INDEPENDENT PROJECT PORTFOLIO
+08
+06 / AI / AUTOMATION
+Telephone Voice Customer Support
+Built a telephone-based voice customer support experience for a computer hardware store.
+TECHNOLOGY STACK
+n8n · Voice agent · Telephony integration
+Incoming call
+Voice agent
+n8n workflow
+Support response
+Logical system view  /  simplified illustration
+Implementation highlights
+• Designed a conversational interface for incoming customer inquiries.
+• Connected voice interactions to automated support workflows.
+• Focused on reducing friction for customers who prefer telephone support.
+System design
+Illustrative flow: speech input is interpreted, routed to support logic and converted into a spoken
+response. Provider details are not confirmed.
+Public project link not supplied.
+
+
+SOLA AJAYI   /   INDEPENDENT PROJECT PORTFOLIO
+09
+07 / AI ENGINEERING
+AI-Powered Digital Twin
+Built a conversational assistant integrated into a personal portfolio website to answer questions
+about professional experience and technical expertise.
+TECHNOLOGY STACK
+Python · LangChain · RAG
+Portfolio visitor
+Retriever
+LLM + context
+Answer
+Logical system view  /  simplified illustration
+Implementation highlights
+• Prepared career and project knowledge for retrieval.
+• Used LangChain and retrieval-augmented generation to ground responses in relevant context.
+• Integrated the assistant into the portfolio as an interactive visitor experience.
+System design
+A retrieval layer supplies relevant knowledge to the model rather than relying solely on pretrained
+information.
+https://github.com/ebzeal/portfolio
+
+
+SOLA AJAYI   /   INDEPENDENT PROJECT PORTFOLIO
+10
+08 / AI ENGINEERING
+Agentic AI Customer Support
+System
+Built a multi-agent support system for customer inquiries, order tracking, refunds and fraud-risk
+workflows.
+TECHNOLOGY STACK
+Python · Django · LangChain · Claude API · Gemini API · ChromaDB · MySQL · SSE
+Customer request
+Agent routing
+Tools / RAG
+SSE dashboard
+Logical system view  /  simplified illustration
+Implementation highlights
+• Implemented agent orchestration and LLM tool calling.
+• Used RAG over company documents and policies to support grounded responses.
+• Built a real-time dashboard with Server-Sent Events for agent activity, tool execution and
+escalations.
+System design
+Agents coordinate task execution while the event stream exposes workflow activity to operators.
+https://github.com/ebzeal/AgentWorks
+
+
+SOLA AJAYI   /   INDEPENDENT PROJECT PORTFOLIO
+11
+09 / AI ENGINEERING
+MediNotes Pro
+Developed an AI medical documentation application focused on generating medical documents.
+TECHNOLOGY STACK
+AI-assisted medical document generation · Exact stack unconfirmed
+Clinical input
+AI generation
+Document draft
+Human review
+Logical system view  /  simplified illustration
+Implementation highlights
+• Applied generative AI to medical documentation workflows.
+• Focused on converting clinical input into useful document drafts.
+• Clinical review and privacy controls are important design considerations, not verified implemented
+features.
+System design
+Conceptual architecture only: clinical information is transformed into a draft for review. Model,
+storage and deployment details are unconfirmed.
+https://www.linkedin.com/in/ebzeal/
+
+
+SOLA AJAYI   /   INDEPENDENT PROJECT PORTFOLIO
+12
+10 / DATA / AI
+FIFA World Cup Predictor
+Built a data-driven football tournament predictor using team ranking information and simulation.
+TECHNOLOGY STACK
+Python · pandas · Ranking API · Simulation engine
+Ranking API
+Data processing
+Simulation
+Predictions
+Logical system view  /  simplified illustration
+Implementation highlights
+• Retrieved team ranking data through an API.
+• Processed structured data using Python and pandas.
+• Developed a simulation engine to explore tournament outcomes.
+System design
+The simulation converts ranking inputs into modeled outcomes; predictions are estimates rather
+than guaranteed results.
+Public project link not supplied.

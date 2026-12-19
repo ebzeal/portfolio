@@ -15,7 +15,7 @@ const jetbrainsMono = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Olusol Ajayi - Software/AI Engineer',
+  title: 'Olusola Ajayi - Software/AI Engineer',
   description:
     'Senior Full-Stack Engineer with 8+ years building scalable web applications across fintech, AI platforms, and industrial systems. React, TypeScript, Node.js, AWS.',
   icons: {
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     apple: '/images/sola-ajayi.png',
   },
   openGraph: {
-    title: 'Olusol Ajayi - Software/AI Engineer',
+    title: 'Olusola Ajayi - Software/AI Engineer',
     description:
       'Building scalable web applications across fintech, AI, and industrial systems.',
   },

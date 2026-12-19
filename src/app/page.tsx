@@ -14,8 +14,8 @@ export default function Home() {
       <Nav />
       <Hero />
       {/* <Stats /> */}
+       <Projects />
       <Highlights />
-      {/* <Projects /> */}
       <Career />
       {/* <Capabilities /> */}
       <About />

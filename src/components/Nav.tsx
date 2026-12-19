@@ -3,7 +3,7 @@
 import { useState } from 'react'
 
 const LINKS = [
-  // { label: 'Projects', href: '#projects' },
+  { label: 'Projects', href: '#projects' },
   { label: 'Career', href: '#career' },
   { label: 'Live Products', href: '#live-products' },
   { label: 'About', href: '#about' },
@@ -35,6 +35,15 @@ export function Nav() {
               </a>
             </li>
           ))}
+          <li>
+            <a
+              href="/portfolio.pdf"
+              download="Sola_Ajayi_Developer_Portfolio.pdf"
+              className="text-sm font-medium text-sky-400 hover:text-sky-300"
+            >
+              Portfolio
+            </a>
+          </li>
           <li>
             <a
               href="/resume.pdf"
@@ -80,6 +89,15 @@ export function Nav() {
                 </a>
               </li>
             ))}
+            <li>
+              <a
+                href="/portfolio.pdf"
+                download="Sola_Ajayi_Developer_Portfolio.pdf"
+                className="text-sky-400 font-medium"
+              >
+                Portfolio
+              </a>
+            </li>
             <li>
               <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" className="text-sky-400 font-medium">
                 Resume
